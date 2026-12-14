@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Faoxima Payment Connector</title>
+  <desc id="description">Faoxima connects to a payment gateway through a reusable adapter.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#181326"/>
+      <stop offset="1" stop-color="#100F1A"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#855EFF" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#855EFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#D7C6FF" stroke-opacity=".09"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1198" height="358" x="1" y="1" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="url(#background)"/>
+    <ellipse cx="921" cy="176" rx="399" ry="259" fill="url(#glow)"/>
+    <rect x="589" width="611" height="360" fill="url(#grid)"/>
+    <path d="M77 263H533" stroke="#7D65AD" stroke-opacity=".55"/>
+    <g font-family="system-ui,Segoe UI,sans-serif">
+      <text x="77" y="100" fill="#CAB4FF" font-size="21" font-weight="700" letter-spacing="3">FAOXIMA</text>
+      <text x="73" y="167" fill="#F7F1FF" font-size="56" font-weight="750">Payment</text>
+      <text x="73" y="229" fill="#D9C8FF" font-size="56" font-weight="750">Connector</text>
+      <text x="77" y="300" fill="#D0C5DE" font-size="20">PHP reference template</text>
+    </g>
+    <path d="M691 170H1065" stroke="#AB91FF" stroke-width="2" stroke-dasharray="4 8"/>
+    <g fill="#241934" stroke="#7860A7" stroke-width="2">
+      <rect x="650" y="130" width="82" height="80" rx="18"/>
+      <rect x="1024" y="130" width="82" height="80" rx="18"/>
+    </g>
+    <rect x="820" y="111" width="116" height="118" rx="26" fill="#49317A" stroke="#BDA7FF" stroke-width="2"/>
+    <g fill="none" stroke="#E4D6FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m683 159-10 11 10 11m17-22 10 11-10 11m-5-26-8 30"/>
+      <path d="M873 165l-4 4a8 8 0 0 0 11 11l9-9a8 8 0 0 0-5-14m-1 18 4-4a8 8 0 0 0-11-11l-9 9a8 8 0 0 0 5 14"/>
+      <rect x="1045" y="155" width="40" height="30" rx="5"/>
+      <path d="M1045 164h40m-33 12h10"/>
+    </g>
+    <g fill="#E8DCFF" font-family="system-ui,Segoe UI,sans-serif" font-size="17" font-weight="600" text-anchor="middle">
+      <text x="691" y="270">Faoxima</text>
+      <text x="878" y="270">Adapter</text>
+      <text x="1065" y="270">Gateway</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="358" rx="26" fill="none" stroke="#55416F" stroke-width="2"/>
+</svg>

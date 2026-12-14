@@ -1,0 +1,21 @@
+.demo-notice{display:flex;gap:12px;align-items:flex-start;margin:0 0 20px;padding:13px 16px;border-radius:14px;border:1px solid rgba(251,191,36,.45);background:rgba(251,191,36,.09);color:#FDE68A}
+.demo-notice svg{inline-size:22px;block-size:22px;flex:none;margin-top:2px}
+.demo-notice p{margin:0;font-weight:500;line-height:1.9}
+.actions form{display:inline-flex;margin:0}
+.actions .btn{display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.menu-user{grid-column:1/-1;overflow-wrap:anywhere}
+select{inline-size:100%}
+.kv .copy{margin:0}
+.keybox label{display:block;margin-top:10px}
+.checkout-summary{margin:4px 0 18px}
+.checkout-summary .amount{font-size:22px;font-weight:700;color:var(--text)}
+.checkout-actions{gap:12px}
+.checkout-actions .btn{min-inline-size: min(100%, 150px)}
+.log{max-height:480px}
+.badge{white-space:nowrap}
+@media(max-width:560px){
+  .demo-notice{padding:11px 12px}
+  .checkout-actions,.checkout-actions form,.checkout-actions .btn{inline-size:100%}
+  .actions form{inline-size:100%}
+  .actions form .btn{inline-size:100%}
+}

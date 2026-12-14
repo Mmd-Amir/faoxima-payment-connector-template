@@ -1,0 +1,18 @@
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+
+<FilesMatch "(^\.|~$|\.(?i:bak|old|orig|save|swp|swo|tmp|log|ini|env|conf|cnf|sql|sqlite|sqlite3|db|json|lock|dist|md|txt|yml|yaml|xml|sh|zip|tar|gz|tgz|7z|rar|phar|inc)$)">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    Header always set X-Robots-Tag "noindex, nofollow"
+    Header always set X-Frame-Options "DENY"
+    Header always unset X-Powered-By
+</IfModule>

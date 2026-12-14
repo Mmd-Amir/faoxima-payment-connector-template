@@ -1,0 +1,7 @@
+/faoxima-pay-app/config.php
+/faoxima-pay-app/config.php.tmp-*
+/faoxima-pay-app/logs/
+/faoxima-pay-app/storage/
+/faoxima-pay-app/setup-code.txt
+/faoxima-pay-app/setup.disabled
+/.env*
